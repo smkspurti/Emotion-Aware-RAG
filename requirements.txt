@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+torch
+transformers
+accelerate
+bitsandbytes
+faiss-cpu
+numpy
+scipy
+scikit-learn
